@@ -1,0 +1,15 @@
+---
+title: "Hacemos pruebas"
+output: html_notebook
+---
+
+Esto es una prueba
+
+```{r}
+
+print("Hola Mundo")
+print("Hola Mundo 2")
+
+plot(cars)
+
+```
